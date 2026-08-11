@@ -34,7 +34,7 @@ Each query for this project is aimed at  investigating specific aspects of the d
 ### 1. Top paying Data Analyst Jobs
 To identify the highest paying roles, I filtered data analyst positions by average yearly salary and location, focusing on remote jobs.
 
-'''sql
+```sql
 SELECT
 job_id,
 job_title,
@@ -54,7 +54,7 @@ salary_year_avg IS NOT NULL
 ORDER BY
 salary_year_avg DESC
 LIMIT 10
-'''
+```
 Here were the top analysts jobs om 2023:
 - **Wide Salary Range:** Top 10 paying data analyst roles span from 184,000 to $650,000, indicating significant sakary potential.
 
@@ -65,7 +65,7 @@ Here were the top analysts jobs om 2023:
 ### 2. Top Paying Job Skills
 To identify the most valuable skills, I joined the highest-paying Data Analyst positions in Canada with their required skills. This reveals which specific tools and technologies command the highest salaries in the market.
 
-'''sql
+```sql
 WITH top_paying_jobs AS (
 SELECT
 job_id,
@@ -93,7 +93,7 @@ INNER JOIN skills_job_dim ON top_paying_jobs.job_id = skills_job_dim.job_id
 INNER JOIN skills_dim ON skills_job_dim.skill_id = skills_dim.skill_id
 ORDER BY
 salary_year_avg
-'''
+```
 Here were the top skills for the highest-paying Data Analyst jobs in 2023:
 - **SQL:** is leading with a count of 8.
 - **Python:** follows closely with a count of 7.
@@ -102,7 +102,7 @@ Here were the top skills for the highest-paying Data Analyst jobs in 2023:
 ### 3 In-Demand Skills for Data Analysts
 The query helps identify the skills most frequently requested in job postings, focusing on areas in high demand.
 
-'''sql
+```sql
 SELECT 
 skills,
 COUNT(skills_job_dim.job_id) AS demand_count
@@ -117,7 +117,7 @@ skills
 ORDER BY
 demand_count DESC
 LIMIT 5
-'''
+```
 - **SQL** and **Excel** are fundamental,emphasizing the need for strong skills in data processing and spreadsheet manipulation.
 
 - Programming and visualizations tools like **Python**, **Tableau**, **Power BI** are essential.
@@ -125,7 +125,7 @@ LIMIT 5
 ### 4 Skills Based on Salary
 Exploring the average salaries associated with different revealed which skills are the highest paying
 
-'''sql
+```sql
 SELECT 
 skills,
 ROUND(AVG(salary_year_avg), 0) AS med_salary
@@ -140,7 +140,7 @@ skills
 ORDER BY
 med_salary DESC
 LIMIT 25
-'''
+```
 Here is a breakdown of the results for the top paying skills for Data Analysts:
 
 **High Demand For Big Data & ML Skills:** top salaries are commanded by analysts skilled in big data technologies(PySpark, Couchbase), machine learning tools(DataRobot, Jupyter) and Python libraries(Pandas,NumPy).
