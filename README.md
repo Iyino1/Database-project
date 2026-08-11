@@ -55,7 +55,7 @@ ORDER BY
 salary_year_avg DESC
 LIMIT 10
 ```
-Here were the top analysts jobs om 2023:
+Here were the top analysts jobs of 2023:
 - **Wide Salary Range:** Top 10 paying data analyst roles span from 184,000 to $650,000, indicating significant sakary potential.
 
 - **Diverse Employers:** Companies like Meta, AT&T, etc are some of the jobs offering high salaries
