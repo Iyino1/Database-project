@@ -152,7 +152,7 @@ Here is a breakdown of the results for the top paying skills for Data Analysts:
 ### 5 Most Optimal Skills to Learn
 Combining insights from demand and salary data, this query aimed to pinpoint skills that are both in high demand and have high salaries, offering a strategic focus for skill development.
 
-'''sql
+'''
 WITH skills_demand AS (
 SELECT 
 skills_dim.skill_id,
