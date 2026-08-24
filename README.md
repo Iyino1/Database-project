@@ -212,3 +212,6 @@ I learned the various ways you can use SQL to tell a story with data.
 # Conclusions
 
 This project helped to enhance my SQL skills. By giving myself a specific amount of information to look for I was able to grasp a full range of SQL techniques and tools which only served to broaden my understanding.
+
+
+random
